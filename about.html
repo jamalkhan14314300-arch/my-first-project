@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saylani Tech - About Us</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body { font-family: 'Urbanist', sans-serif; background-color: #FDFDFD; overflow-x: hidden; }
+        
+        /* --- LOGO SLIDER (EXACT PIC STYLE) --- */
+        .logo-container {
+            overflow: hidden;
+            padding: 50px 0;
+            white-space: nowrap;
+            position: relative;
+            background: #fff;
+        }
+
+        /* Fade effects on edges */
+        .logo-container::before, .logo-container::after {
+            content: "";
+            height: 100%;
+            position: absolute;
+            width: 150px;
+            z-index: 2;
+            pointer-events: none;
+        }
+        .logo-container::before {
+            left: 0;
+            top: 0;
+            background: linear-gradient(to right, white, transparent);
+        }
+        .logo-container::after {
+            right: 0;
+            top: 0;
+            background: linear-gradient(to left, white, transparent);
+        }
+
+        .logo-track {
+            display: inline-flex;
+            align-items: center;
+            animation: scroll 40s linear infinite;
+            width: max-content;
+        }
+
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        .logo-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin: 0 50px;
+            filter: grayscale(100%);
+            opacity: 0.5;
+            transition: all 0.4s ease;
+            cursor: pointer;
+        }
+
+        .logo-item:hover {
+            filter: grayscale(0%);
+            opacity: 1;
+            transform: scale(1.05);
+        }
+
+        .logo-icon {
+            width: 35px;
+            height: 35px;
+            background: #4B24B1;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 18px;
+        }
+
+        .logo-text {
+            font-size: 24px;
+            font-weight: 800;
+            color: #1e1b4b;
+            letter-spacing: -1px;
+        }
+
+        /* Timeline Styles */
+        .timeline-line {
+            width: 2px;
+            background: #f1f1f1;
+            position: absolute;
+            left: 50%;
+            height: 100%;
+            transform: translateX(-50%);
+        }
+        .timeline-dot {
+            width: 14px;
+            height: 14px;
+            background: #4B24B1;
+            border-radius: 50%;
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 10;
+            box-shadow: 0 0 0 5px rgba(75, 36, 177, 0.1);
+        }
+
+        .gallery-img {
+            border-radius: 24px;
+            width: 100%;
+            height: 450px;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        .gallery-img:hover { transform: scale(1.02); }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <nav class="flex justify-between items-center px-10 py-6 sticky top-0 bg-white/80 backdrop-blur-md z-50">
+        <div class="flex items-center gap-2">
+            <img src="logo.png" width="120">
+            <span class="font-black text-xl tracking-tight leading-none">JAMAL KHAN <br><small class="text-[10px] tracking-widest uppercase opacity-50">Tech Limited</small></span>
+        </div>
+        <div class="hidden md:flex gap-8 font-bold text-xs uppercase tracking-widest">
+            <a href="home.html" class="hover:text-purple-700">Home</a>
+            <a href="about.html" class="text-purple-700">About us</a>
+            <a href="portfolio.html" class="hover:text-purple-700">Portfolio</a>
+            <a href="contact.html" class="hover:text-purple-700">Contact us</a>
+        </div>
+        <button class="bg-black text-white px-6 py-3 rounded-full font-bold text-xs">GET IN TOUCH</button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="px-10 py-24 text-center max-w-4xl mx-auto">
+        <h1 class="text-5xl md:text-7xl font-extrabold text-gray-900 mb-8 leading-[1.1] tracking-tighter">
+            Shaping Better Digital Experiences for Everyone
+        </h1>
+        <p class="text-gray-500 text-xl leading-relaxed font-medium">
+            Turning ideas into refined digital products that help people connect, work, and grow — built through a careful blend of research, creativity, and technology.
+        </p>
+    </section>
+
+    <!-- UPDATED LOGO SLIDER (PIC STYLE) -->
+    <div class="logo-container border-y border-gray-100">
+        <div class="logo-track">
+            <!-- Set 1 -->
+            <div class="logo-item">
+                <div class="logo-icon"><i class="fa-solid fa-cube"></i></div>
+                <span class="logo-text">Logoipsum</span>
+            </div>
+            <div class="logo-item">
+                <div class="logo-icon" style="background: #0ea5e9;"><i class="fa-solid fa-layer-group"></i></div>
+                <span class="logo-text">Logoipsum</span>
+            </div>
+            <div class="logo-item">
+                <div class="logo-icon" style="background: #f59e0b;"><i class="fa-solid fa-bolt"></i></div>
+                <span class="logo-text">Logoipsum</span>
+            </div>
+            <div class="logo-item">
+                <div class="logo-icon" style="background: #ec4899;"><i class="fa-solid fa-circle-nodes"></i></div>
+                <span class="logo-text">Logoipsum</span>
+            </div>
+            <div class="logo-item">
+                <div class="logo-icon" style="background: #10b981;"><i class="fa-solid fa-wind"></i></div>
+                <span class="logo-text">Logoipsum</span>
+            </div>
+            <!-- Duplicated for seamless loop -->
+            <div class="logo-item">
+                <div class="logo-icon"><i class="fa-solid fa-cube"></i></div>
+                <span class="logo-text">Logoipsum</span>
+            </div>
+            <div class="logo-item">
+                <div class="logo-icon" style="background: #0ea5e9;"><i class="fa-solid fa-layer-group"></i></div>
+                <span class="logo-text">Logoipsum</span>
+            </div>
+            <div class="logo-item">
+                <div class="logo-icon" style="background: #f59e0b;"><i class="fa-solid fa-bolt"></i></div>
+                <span class="logo-text">Logoipsum</span>
+            </div>
+            <div class="logo-item">
+                <div class="logo-icon" style="background: #ec4899;"><i class="fa-solid fa-circle-nodes"></i></div>
+                <span class="logo-text">Logoipsum</span>
+            </div>
+            <div class="logo-item">
+                <div class="logo-icon" style="background: #10b981;"><i class="fa-solid fa-wind"></i></div>
+                <span class="logo-text">Logoipsum</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Process Timeline -->
+    <section class="max-w-6xl mx-auto px-10 py-32 relative">
+        <div class="timeline-line"></div>
+        
+        <!-- Step 01 -->
+        <div class="flex justify-between items-center mb-40 relative">
+            <div class="w-1/2 pr-24 text-right">
+                <span class="text-7xl font-black text-gray-100 block mb-4">01</span>
+                <h3 class="text-3xl font-bold mb-6 text-indigo-950">Fast-Track Your MVP with Seamless Branding</h3>
+                <p class="text-gray-500 text-lg leading-relaxed">We help you launch with a strong visual identity from day one. Logo, UI/UX, and brand elements are crafted to reflect your product's essence.</p>
+            </div>
+            <div class="timeline-dot"></div>
+            <div class="w-1/2"></div>
+        </div>
+
+        <!-- Step 02 -->
+        <div class="flex justify-between items-center mb-40 relative">
+            <div class="w-1/2"></div>
+            <div class="timeline-dot"></div>
+            <div class="w-1/2 pl-24">
+                <span class="text-7xl font-black text-gray-100 block mb-4">02</span>
+                <h3 class="text-3xl font-bold mb-6 text-indigo-950">Strategic Product Development</h3>
+                <p class="text-gray-500 text-lg leading-relaxed">Building robust architectures that scale. We ensure your digital product is not just beautiful but technically sound and future-proof.</p>
+            </div>
+        </div>
+
+        <!-- Step 03 -->
+        <div class="flex justify-between items-center mb-10 relative">
+            <div class="w-1/2 pr-24 text-right">
+                <span class="text-7xl font-black text-gray-100 block mb-4">03</span>
+                <h3 class="text-3xl font-bold mb-6 text-indigo-950">User-Centric Design Philosophy</h3>
+                <p class="text-gray-500 text-lg leading-relaxed">Putting the user at the heart of everything we do. Our research-driven design process ensures maximum engagement and satisfaction.</p>
+            </div>
+            <div class="timeline-dot"></div>
+            <div class="w-1/2"></div>
+        </div>
+    </section>
+
+    <!-- Office Gallery Banner -->
+    <section class="px-10 py-24 bg-[#fafafa]">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-7xl mx-auto">
+            <div class="relative overflow-hidden group rounded-[32px] shadow-2xl">
+                <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80" class="gallery-img">
+                <div class="absolute top-12 left-12 text-white z-10">
+                    <h2 class="text-5xl font-black uppercase italic leading-[0.9]">IT ALWAYS SEEMS<br><span class="text-8xl block mt-2">IMPOSSIBLE</span><br><span class="text-4xl">UNTIL IT'S DONE</span></h2>
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-black/20"></div>
+            </div>
+            <div class="flex flex-col gap-8">
+                <img src="https://images.unsplash.com/photo-1542744094-24638eff58bb?auto=format&fit=crop&q=80" class="gallery-img !h-[210px]">
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80" class="gallery-img !h-[210px]">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#0f0721] text-white pt-32 pb-12 px-10">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-24">
+            <div class="md:col-span-1">
+                <h2 class="text-6xl font-extrabold leading-[1.1] mb-12">Let's Build the <br>Future Together</h2>
+                <button class="bg-white text-black px-10 py-4 rounded-full font-bold text-sm hover:bg-gray-200 transition">GET STARTED</button>
+            </div>
+            <div class="space-y-12">
+                <div>
+                    <h4 class="font-bold text-gray-500 uppercase tracking-[0.3em] text-xs mb-8">Extra Links</h4>
+                    <ul class="space-y-4 font-bold text-lg">
+                        <li><a href="home.html" class="hover:text-purple-400 transition">Home</a></li>
+                        <li><a href="about.html" class="hover:text-purple-400 transition">About us</a></li>
+                        <li><a href="portfolio.html" class="hover:text-purple-400 transition">Portfolio</a></li>
+                        <li><a href="contact.html" class="hover:text-purple-400 transition">Contact us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="space-y-12">
+                <div>
+                    <h4 class="font-bold text-gray-500 uppercase tracking-[0.3em] text-xs mb-8">Contact</h4>
+                    <p class="text-gray-400 font-medium leading-relaxed mb-8 text-lg">
+                       Faisal Town Brewery Road Quetta Balochistan <br> Pakistan
+                        
+        
+                    </p>
+                    <p class="font-black text-2xl mb-2">+92 333 3952768</p>
+                    <p class="text-purple-400 font-bold">jamalkhan14314300@gamil.com</p>
+                </div>
+            </div>
+        </div>
+        <div class="mt-32 pt-10 border-t border-white/5 text-center text-xs font-bold text-gray-600 tracking-widest">
+            © 2026 JAMAL KHAN TECH LIMITED. ALL RIGHTS RESERVED.
+        </div>
+    </footer>
+
+</body>
+</html>
